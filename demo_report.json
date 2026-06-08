@@ -1,0 +1,418 @@
+{
+  "meta": {
+    "brand_keywords": ["花田少女英语"],
+    "competitor_keywords": ["薄荷英语", "流利说"],
+    "date_range_days": 60,
+    "generated_at": "2024-01-15T10:30:00Z",
+    "stats": {
+      "notes_total": 523,
+      "notes_analyzed": 312,
+      "comments_total": 8420,
+      "videos_transcribed": 45
+    }
+  },
+
+  "conclusions": [
+    {
+      "title": "竞品薄荷英语正在全力押注「AI对话练习」赛道，花田在该方向几乎缺席",
+      "evidence": "薄荷英语近60天共发布203篇笔记，其中127篇（62.6%）核心打点为AI口语练习，互动均值4821；花田同期仅9篇涉及AI相关内容，互动均值仅1203，差距达4倍"
+    },
+    {
+      "title": "用户流失核心原因不是价格，而是「老师稳定性」问题长期未被正面回应",
+      "evidence": "8420条评论中，「换老师」「老师不固定」相关表述出现671次，占全部负面评论的38.4%；该话题下官号回复率不足10%，竞品流利说已有专项内容做正面说明"
+    },
+    {
+      "title": "达人图文是当前赛道互动效率最高的内容形式，花田投入严重不足",
+      "evidence": "花田达人图文仅占总内容的18%，但该类型平均互动为3847，是官号图文的2.1倍；竞品薄荷英语达人图文占比已达41%"
+    }
+  ],
+
+  "notes_analysis": {
+    "overview": {
+      "total": 312,
+      "by_type": {
+        "image": 198,
+        "video": 114
+      },
+      "by_author_type": {
+        "official": 89,
+        "kol": 112,
+        "ugc": 111
+      },
+      "by_source": {
+        "brand": 143,
+        "competitor": 169
+      }
+    },
+
+    "brand_vs_competitor": {
+      "brand": {
+        "name": "花田少女英语",
+        "total": 143,
+        "avg_liked": 1456,
+        "avg_collected": 987,
+        "avg_comment": 134,
+        "top_themes": [
+          { "theme": "外教一对一体验", "count": 54, "ratio": 0.38, "avg_engagement": 1890 },
+          { "theme": "学员成果展示", "count": 38, "ratio": 0.27, "avg_engagement": 2340 },
+          { "theme": "课程介绍/促销", "count": 29, "ratio": 0.20, "avg_engagement": 780 },
+          { "theme": "口语学习技巧", "count": 22, "ratio": 0.15, "avg_engagement": 1230 }
+        ],
+        "viral_pattern": {
+          "high_engagement": {
+            "threshold": "赞藏合计 > 3000",
+            "count": 18,
+            "title_pattern": "结果前置型：学员真实转变故事，痛点共鸣强",
+            "content_pattern": "第1-2句描述学员痛点，第3-5句展示具体转变结果（配真实截图），最后引导评论区互动",
+            "sample_titles": [
+              "三十岁开始学英语，花田改变了什么",
+              "哑巴英语10年，外教一节课说了这句话",
+              "花了5000学外教课，值吗？我来告诉你"
+            ]
+          },
+          "low_engagement": {
+            "threshold": "赞藏合计 < 800",
+            "count": 47,
+            "title_pattern": "功能介绍型：直接描述课程特色或促销信息",
+            "content_pattern": "平铺直叙介绍课程模块，缺少用户视角和情绪钩子，广告感强"
+          }
+        }
+      },
+      "competitor": {
+        "breakdown": [
+          {
+            "name": "薄荷英语",
+            "total": 112,
+            "avg_liked": 3124,
+            "avg_collected": 2341,
+            "avg_comment": 312,
+            "top_themes": [
+              { "theme": "AI口语练习体验", "count": 67, "ratio": 0.60, "avg_engagement": 3800 },
+              { "theme": "碎片时间学习场景", "count": 24, "ratio": 0.21, "avg_engagement": 3200 },
+              { "theme": "性价比/和外教课对比", "count": 13, "ratio": 0.12, "avg_engagement": 4600 },
+              { "theme": "打卡/学习记录", "count": 8, "ratio": 0.07, "avg_engagement": 1800 }
+            ],
+            "viral_pattern": {
+              "high_engagement": {
+                "threshold": "赞藏合计 > 5000",
+                "count": 21,
+                "title_pattern": "场景化使用：「上班摸鱼练口语」「睡前10分钟」等极具体场景",
+                "content_pattern": "聚焦碎片时间使用场景，主打「不需要大段时间」，降低决策门槛；高互动内容几乎都有「和外教课对比」的隐性叙事",
+                "sample_titles": [
+                  "上班摸鱼也能练口语，AI不会嫌弃我",
+                  "戒掉外教课3个月，口语反而更好了",
+                  "花了3万买外教课，不如这个App练口语"
+                ]
+              },
+              "low_engagement": {
+                "threshold": "赞藏合计 < 1500",
+                "count": 29,
+                "title_pattern": "功能更新公告、新版本介绍",
+                "content_pattern": "纯产品信息，缺少用户场景包装"
+              }
+            }
+          },
+          {
+            "name": "流利说",
+            "total": 57,
+            "avg_liked": 2341,
+            "avg_collected": 1567,
+            "avg_comment": 198,
+            "top_themes": [
+              { "theme": "AI发音评测", "count": 21, "ratio": 0.37, "avg_engagement": 2800 },
+              { "theme": "自学路径规划", "count": 17, "ratio": 0.30, "avg_engagement": 2200 },
+              { "theme": "价格亲民/性价比", "count": 12, "ratio": 0.21, "avg_engagement": 1900 },
+              { "theme": "打卡体系", "count": 7, "ratio": 0.12, "avg_engagement": 1400 }
+            ],
+            "viral_pattern": {
+              "high_engagement": {
+                "threshold": "赞藏合计 > 3500",
+                "count": 9,
+                "title_pattern": "省钱路径型：「不花大钱也能学好英语」",
+                "content_pattern": "直接挑战「学英语=花大钱」认知，将AI练习定位为「聪明人的选择」，隐性打击外教课性价比",
+                "sample_titles": [
+                  "英语好不需要花大钱，我是怎么练的",
+                  "自学英语半年，花了不到500块"
+                ]
+              },
+              "low_engagement": {
+                "threshold": "赞藏合计 < 1000",
+                "count": 21,
+                "title_pattern": "常规学习打卡、功能介绍",
+                "content_pattern": "缺少核心观点和冲突感"
+              }
+            }
+          }
+        ]
+      }
+    },
+
+    "image_vs_video": {
+      "image": {
+        "total": 198,
+        "avg_liked": 1987,
+        "avg_collected": 1456,
+        "avg_comment": 187,
+        "by_source": {
+          "brand": { "count": 87, "avg_engagement": 1650 },
+          "competitor": { "count": 111, "avg_engagement": 2890 }
+        },
+        "viral_pattern": {
+          "high_engagement": {
+            "threshold": "赞藏合计 > 3500",
+            "count": 34,
+            "title_pattern": "判断辅助型：选择攻略、对比测评、踩坑指南",
+            "content_pattern": "以第三方视角给出选择标准，评论区自然引发「我也在纠结」讨论；配图以对比表格、真实截图为主，信息密度高",
+            "sample_titles": [
+              "成人英语怎么选？3个维度帮你判断",
+              "花了5000买了3个平台的课，最后只留了这一个",
+              "外教课踩坑指南，看完少花冤枉钱"
+            ]
+          },
+          "low_engagement": {
+            "threshold": "赞藏合计 < 800",
+            "count": 78,
+            "title_pattern": "纯种草型或功能介绍型",
+            "content_pattern": "广告感明显，配图以品牌素材为主，缺少真实用户视角"
+          }
+        }
+      },
+      "video": {
+        "total": 114,
+        "avg_liked": 2341,
+        "avg_collected": 1678,
+        "avg_comment": 245,
+        "by_source": {
+          "brand": { "count": 56, "avg_engagement": 1890 },
+          "competitor": { "count": 58, "avg_engagement": 3240 }
+        },
+        "viral_pattern": {
+          "high_engagement": {
+            "threshold": "赞藏合计 > 4000",
+            "count": 22,
+            "title_pattern": "真实场景还原：前后对比、课堂实录、使用过程记录",
+            "content_pattern": "前5秒强钩子（外教说了惊喜的话 / 学员突然流利开口 / AI纠正搞笑时刻），中间展示真实过程，最后3秒引导评论；竖屏、手持感强、非精良制作反而效果更好",
+            "sample_titles": [
+              "学了半年外教课，我录了个视频对比一下",
+              "外教第一句话把我整笑了",
+              "AI听懂了我的四川口音，我哭了"
+            ]
+          },
+          "low_engagement": {
+            "threshold": "赞藏合计 < 1200",
+            "count": 51,
+            "title_pattern": "品牌宣传片风格，精良但缺乏真实感",
+            "content_pattern": "剪辑精良但真实感不足，脚本产品信息密度过高，缺少用户情绪共鸣点"
+          }
+        }
+      }
+    },
+
+    "official_vs_kol": {
+      "official": {
+        "total": 89,
+        "avg_liked": 1123,
+        "avg_collected": 876,
+        "avg_comment": 98,
+        "by_source": {
+          "brand": { "count": 45, "avg_engagement": 980 },
+          "competitor": { "count": 44, "avg_engagement": 1320 }
+        },
+        "content_structure": {
+          "dominant_format": "产品功能介绍、促销活动、学员案例",
+          "tone": "品牌官方视角，强调课程价值和服务保障",
+          "weakness": "互动引导弱，评论区官号人格感不足，用户更多把官号内容当广告而非参考"
+        },
+        "viral_pattern": {
+          "high_engagement": {
+            "threshold": "赞藏合计 > 2000",
+            "count": 11,
+            "title_pattern": "真实学员故事包装：官号发布但内容视角像UGC",
+            "content_pattern": "用学员第一人称叙述转变经历，官号作为平台背书而非主角；或发布「外教老师说了什么」类内容，突出真人互动感",
+            "sample_titles": [
+              "她用了6个月，从不敢开口到主动找外教聊天",
+              "外教这句话，让她哭了"
+            ]
+          },
+          "low_engagement": {
+            "threshold": "赞藏合计 < 500",
+            "count": 54,
+            "title_pattern": "促销信息、功能更新、课程介绍",
+            "content_pattern": "纯品牌视角，用户感知价值低"
+          }
+        }
+      },
+      "kol": {
+        "total": 112,
+        "avg_liked": 3124,
+        "avg_collected": 2341,
+        "avg_comment": 298,
+        "by_source": {
+          "brand": { "count": 26, "avg_engagement": 2890 },
+          "competitor": { "count": 86, "avg_engagement": 3890 }
+        },
+        "content_structure": {
+          "dominant_format": "个人经历分享、选择攻略、对比测评、学习日常vlog",
+          "tone": "第三方视角，强调个人真实体验和独立判断",
+          "strength": "评论区讨论活跃，用户把达人内容当决策参考；「判断辅助型」内容互动显著高于「种草型」"
+        },
+        "viral_pattern": {
+          "high_engagement": {
+            "threshold": "赞藏合计 > 5000",
+            "count": 23,
+            "title_pattern": "决策辅助型：帮用户做判断，而不是直接推产品",
+            "content_pattern": "核心结构：「我面临和你一样的选择」→「我是怎么判断的」→「结论和理由」；产品以自然推荐形式出现，评论区大量出现「我也在纠结」引发讨论",
+            "sample_titles": [
+              "成人学英语，外教课还是AI练习？我试了两个月告诉你",
+              "花了3万买外教课，最后只留了这一个",
+              "英语培训班避坑指南，看完帮你省5000块"
+            ]
+          },
+          "low_engagement": {
+            "threshold": "赞藏合计 < 1500",
+            "count": 41,
+            "title_pattern": "广告感强的种草型，或缺少核心观点的使用分享",
+            "content_pattern": "内容结构明显是品牌提供的模板，缺少达人个人经验和独立观点；或内容平铺直叙，没有能引发讨论的核心冲突点"
+          }
+        }
+      }
+    }
+  },
+
+  "comments_analysis": {
+    "top_concerns": [
+      { "rank": 1, "keyword": "老师稳定性", "count": 671, "example": "又给我换老师了，这是第三个了，学生怎么跟老师建立信任啊" },
+      { "rank": 2, "keyword": "价格/收费", "count": 543, "example": "感觉性价比不如AI练习，有没有优惠" },
+      { "rank": 3, "keyword": "课程时间灵活性", "count": 412, "example": "上班族能约到晚上的课吗，白天根本没时间" },
+      { "rank": 4, "keyword": "口语进步速度", "count": 387, "example": "学了3个月感觉进步不大，是我方法不对吗" },
+      { "rank": 5, "keyword": "外教质量参差", "count": 334, "example": "我约的外教口音很重，能要求换吗" },
+      { "rank": 6, "keyword": "如何开始/报名流程", "count": 298, "example": "想试试，新人有什么课程推荐吗" },
+      { "rank": 7, "keyword": "和竞品对比", "count": 276, "example": "薄荷英语和花田哪个更适合练口语" },
+      { "rank": 8, "keyword": "适合什么水平", "count": 243, "example": "我英语很差，零基础能上吗" },
+      { "rank": 9, "keyword": "续费/长期使用", "count": 198, "example": "上完一期还有没有必要续费" },
+      { "rank": 10, "keyword": "学习方法指导", "count": 167, "example": "外教课之外还需要自己练吗，怎么练" }
+    ],
+
+    "question_types": [
+      { "type": "价格咨询", "count": 543, "ratio": 0.065, "example": "最近有没有优惠活动" },
+      { "type": "效果疑虑", "count": 487, "ratio": 0.058, "example": "真的有用吗，感觉这类课程都差不多" },
+      { "type": "适配询问", "count": 412, "ratio": 0.049, "example": "我只想提升日常口语，适合吗" },
+      { "type": "报名流程", "count": 334, "ratio": 0.040, "example": "在哪里可以试听" },
+      { "type": "老师质量", "count": 298, "ratio": 0.035, "example": "外教都是母语者吗" },
+      { "type": "竞品对比", "count": 276, "ratio": 0.033, "example": "和流利说比哪个更好" },
+      { "type": "投诉/售后", "count": 234, "ratio": 0.028, "example": "客服在吗，我的课有问题" }
+    ],
+
+    "competitor_mentions": [
+      {
+        "name": "薄荷英语",
+        "count": 312,
+        "ratio": 0.037,
+        "context": "多为「薄荷 vs 花田」对比讨论，67%发生在负面评论线程，用户主动比价和问差异",
+        "sample": "同样的钱我买了薄荷3个月，感觉AI练习更灵活，不用迁就老师时间"
+      },
+      {
+        "name": "流利说",
+        "count": 198,
+        "ratio": 0.024,
+        "context": "主要是价格对比，流利说被提及时通常作为「便宜替代品」参照",
+        "sample": "流利说不是更便宜吗，花田贵在哪里"
+      },
+      {
+        "name": "italki",
+        "count": 87,
+        "ratio": 0.010,
+        "context": "高端用户对比，italki被视为「更专业的外教平台」",
+        "sample": "预算够的话直接上italki，外教更专业"
+      },
+      {
+        "name": "多邻国",
+        "count": 76,
+        "ratio": 0.009,
+        "context": "基础入门替代，提及者通常是初级学习者",
+        "sample": "先用多邻国打基础再来上外教课"
+      }
+    ],
+
+    "raw_voices": [
+      { "content": "换了三个老师了，每次都要重新适应，外教课最大的问题就是这个，感觉学习进度完全被打乱", "liked_count": 567 },
+      { "content": "说实话花田的外教质量是我用过几个平台里最参差不齐的，好的真的很好，差的是真的差", "liked_count": 432 },
+      { "content": "最近刷到很多薄荷英语的内容，感觉AI练习确实可以练的更频繁，但是我还是觉得真人外教的反馈更有价值", "liked_count": 389 },
+      { "content": "三十岁开始学英语，上了花田半年，去泰国旅游第一次敢和外国人搭话了，真的很开心", "liked_count": 334 },
+      { "content": "价格是贵，但是我觉得值，关键是要选对外教，建议多试几个找到适合自己的风格", "liked_count": 298 },
+      { "content": "客服处理问题太慢了，上课出问题找不到人，这个体验真的要改", "liked_count": 276 },
+      { "content": "外教真的很好，但是平台能不能把同一个外教给我保留啊，老是换我真的很崩溃", "liked_count": 254 },
+      { "content": "学了一年，从完全不敢开口到现在可以和外国同事正常沟通，花这个钱值了", "liked_count": 231 },
+      { "content": "希望能有更多晚上和周末的课，上班族真的很难约到合适的时间", "liked_count": 198 },
+      { "content": "新人建议先试听再买，外教风格差异很大，找到适合自己的才是关键", "liked_count": 187 }
+    ],
+
+    "high_inquiry_notes": [
+      {
+        "note_id": "note_001",
+        "title": "三十岁开始学英语，我的外教选择经历",
+        "author_type": "ugc",
+        "liked_count": 3421,
+        "inquiry_count": 89,
+        "signals": ["怎么报名", "多少钱", "有试听吗", "链接", "怎么联系"],
+        "top_comment": "在哪里报名啊，我也想试试"
+      },
+      {
+        "note_id": "note_002",
+        "title": "花了5000学外教课，值吗？我来告诉你",
+        "author_type": "kol",
+        "liked_count": 8934,
+        "inquiry_count": 156,
+        "signals": ["多少钱", "有没有优惠", "怎么选外教", "适合我吗"],
+        "top_comment": "有优惠码吗，想试试但是有点贵"
+      },
+      {
+        "note_id": "note_003",
+        "title": "外教课上了半年，口语从0到能正常沟通",
+        "author_type": "ugc",
+        "liked_count": 2187,
+        "inquiry_count": 67,
+        "signals": ["怎么报名", "价格", "零基础可以吗"],
+        "top_comment": "零基础可以上吗，我英语很差"
+      }
+    ]
+  },
+
+  "action_suggestions": [
+    {
+      "priority": 1,
+      "timeframe": "本周",
+      "action": "发一篇正面回应「老师更换」问题的官方内容",
+      "rationale": "评论区671条负面提及集中在「老师稳定性」，占全部负面评论的38.4%，但官号从未正面回应；竞品流利说已有专项内容做正面说明",
+      "suggested_angle": "「为什么我们鼓励你多试几个外教」——把「换老师」重新定义为「找到最适合自己的老师」的过程，配合推出「外教匹配保障」承诺"
+    },
+    {
+      "priority": 2,
+      "timeframe": "未来两周",
+      "action": "增加达人图文投放比例，从18%提升至35%，内容方向聚焦「判断辅助型」",
+      "rationale": "达人图文平均互动3847，是官号图文的2.1倍；高互动达人图文共性是「决策辅助型」内容，而当前花田达人内容广告感强、模板化明显",
+      "suggested_angle": "招募10-15名中腰部英语学习博主，内容方向：「成人英语培训选择攻略」「外教课踩坑指南」，花田以自然推荐形式出现"
+    },
+    {
+      "priority": 3,
+      "timeframe": "未来两周",
+      "action": "针对「外教课 vs AI练习」的对比叙事，发出明确的品牌立场内容",
+      "rationale": "竞品达人视频互动最高的内容核心叙事都是「放弃外教课选AI练习」；评论区312次提及薄荷英语，67%发生在负面线程，花田从未正面回应",
+      "suggested_angle": "「AI打基础 + 真人外教突破口语」学习路径内容，化解用户在两者之间的选择焦虑，而不是回避竞争"
+    },
+    {
+      "priority": 4,
+      "timeframe": "本月",
+      "action": "优化3篇高咨询内容的评论区承接，建立快速回复机制",
+      "rationale": "3篇高咨询内容询问量67-156条/篇，官号回复率不足10%；用户主动询问是最高质量潜在线索，当前大量流失",
+      "suggested_angle": "评论区快速回复模板：①价格问题→引导私信领优惠+试听；②零基础问题→推荐入门路径；③换老师问题→解释匹配机制+保障承诺"
+    },
+    {
+      "priority": 5,
+      "timeframe": "下个月",
+      "action": "官号视频内容向「真实感」方向转型，减少精良制作比例",
+      "rationale": "官号视频中互动高的4篇共性是「真实课堂实录」「学员真实反应」，而低互动内容（占比56%）共性是「品牌宣传片风格」；竞品视频高互动内容也以手持感强、非精良制作为主",
+      "suggested_angle": "尝试发布「外教课堂片段」「学员课后采访」「外教说了什么」系列，降低制作门槛的同时提升真实感"
+    }
+  ]
+}

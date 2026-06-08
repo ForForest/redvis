@@ -1,0 +1,37 @@
+# ---- Secrets / env ----
+.env
+.env.*
+!.env.example
+*.pem
+
+# ---- Python (backend) ----
+venv/
+.venv/
+__pycache__/
+*.py[cod]
+*.egg-info/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# ---- Node / Next.js (frontend) ----
+node_modules/
+.next/
+out/
+build/
+.turbo/
+*.tsbuildinfo
+.pnp.*
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# ---- Editor / agent / OS ----
+.claude/
+.vscode/
+.idea/
+.DS_Store
+*.log
+
+# ---- 运行时状态(自动生成, 不入库) ----
+backend/public_api/_data/

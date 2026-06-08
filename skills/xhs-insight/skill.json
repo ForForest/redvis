@@ -1,0 +1,43 @@
+{
+  "name": "xhs-insight",
+  "version": "0.1.0",
+  "description": "小红书内容洞察工具：关键词爆款分析、账号内容拆解、评论需求分析",
+  "author": "Redvis",
+  "license": "proprietary",
+  "entry": "SKILL.md",
+  "tools": [
+    {
+      "name": "xhs_keyword_insight",
+      "description": "分析小红书关键词的爆款规律、内容方向、用户需求",
+      "parameters": {
+        "keyword": { "type": "string", "required": true, "description": "要分析的关键词" },
+        "sample_size": { "type": "integer", "default": 10, "description": "分析笔记数量（免费层最多10篇）" },
+        "analyze_comments": { "type": "boolean", "default": false, "description": "是否同时分析评论" },
+        "comment_note_limit": { "type": "integer", "default": 3, "description": "评论来源笔记数（免费层最多3篇）" },
+        "include_note_link": { "type": "boolean", "default": false, "description": "是否在证据中附笔记链接" }
+      }
+    },
+    {
+      "name": "xhs_account_insight",
+      "description": "拆解小红书账号的内容结构、选题分布、爆款模板",
+      "parameters": {
+        "user_id": { "type": "string", "required": true, "description": "小红书用户 user_id" },
+        "sample_size": { "type": "integer", "default": 10, "description": "分析笔记数量（免费层最多10篇）" },
+        "include_note_link": { "type": "boolean", "default": false, "description": "是否在证据中附笔记链接" }
+      }
+    },
+    {
+      "name": "xhs_comment_insight",
+      "description": "分析小红书关键词下用户评论的痛点、需求、正负面主题",
+      "parameters": {
+        "keyword": { "type": "string", "required": true, "description": "要分析的关键词" },
+        "sample_size": { "type": "integer", "default": 10, "description": "采集笔记数量（免费层最多10篇）" },
+        "comment_note_limit": { "type": "integer", "default": 3, "description": "评论来源笔记数（免费层最多3篇）" }
+      }
+    }
+  ],
+  "config_schema": {
+    "api_base_url": { "type": "string", "required": true, "description": "Redvis 后端地址，如 https://your-backend.com" },
+    "api_key": { "type": "string", "required": true, "secret": true, "description": "API 密钥" }
+  }
+}
